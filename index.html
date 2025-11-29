@@ -4,137 +4,157 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Priceless Beauty</title>
-     <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"
-      integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./style (2).css ">
+    <link rel="stylesheet" href="./bootstrap-5.3.6-dist/css/bootstrap.min.css">
+    <script src="./bootstrap-5.3.6-dist/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
-<body>
-    <div class="container">
-        <div class="form-header">
-            <div class="image-section">
-                <img src="./assets/imgs2/set-of-cosmetic-products-with-lavender-flowers-hair-care-products-3d-illustration-photo.jpg" alt="Person holding phone">
-            </div>
-            <div class="text-section">
-                <h2>PRODUCT REVIEW</h2>
-            </div>
-        </div>
+<body><section id="nav-bar">
+        
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="./assets/imgs/download.jpg" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+       <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#top">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#services">SERVICES</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about-us">ABOUT US</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#testimonials">TESTIMONIALS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#footer">CONTACT</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+</section>
 
-        <form class="review-form" id="reviewForm" action="https://formspree.io/f/mgvjdovq"
-  method="POST">
-            <div class="row">
-                <div class="form-group">
-                    <label>First Name</label>
-                    <input type="text" placeholder="First Name" id="first-name" name="first_name" class="border" required>
-                </div>
-                <div class="form-group">
-                    <label>Last Name</label>
-                    <input type="text" placeholder="Last Name" id="last-name" name="last_name" class="border" required>
-                </div>
-            </div>
+<section id="banner">
+  <div class="container">
+    <div class="row text-center">
+      <div class="col-md-6">
+        <p class="promo-title">BEST HAIR CARE AND BEAUTY ENHANCEMENT PLUG</p>
+        <p>Patronize Priceless Beauty to get the best of hair care products.</p>
+      </div>
 
-            <div class="row">
-                <div class="form-group">
-                    <label>Email</label>
-                    <input type="email" placeholder="example@email.com" name="email" id="email" class="border" required>
-                </div>
-                <div class="form-group">
-                    <label>Phone Number</label>
-                    <input type="tel" placeholder="(000) 000-0000" name="contact" id="contact" class="border" required>
-                </div>
-            </div>
+      <div class="col-md-6">
+        <img src="./assets/imgs/IMG-20251014-WA0011.jpg" alt="" class="img-fluid">
+      </div>
+    </div>
+  </div>
+</section>
 
-            <div class="form-group full">
-                <label>Which product would you like to review?</label>
-                <select id="select" name="product_choice" required>
-                    <option>Please Select</option>
-                    <option>Anti dandruff hair cream</option>
-                    <option>Hair booster cream</option>
-                    <option>After shave spray</option>
-                    <option>Anti dandruff spray</option>
-                    <option>Anti dandruff conditional</option>
-                    <option>Hair growth oil</option>
-                    <option>Hair tonic</option>
-                    <option>Treatment oil</option>
-                </select>
-            </div>
-
-            <div class="ratings">
-                <div class="rating-group" data-name="quality">
-                    <label>Quality</label>
-                    <input type="hidden" name="quality" value="0">
-                    <div class="stars">
-                        <i class="far fa-star" data-value="1"></i><i class="far fa-star" data-value="2"></i>
-                        <i class="far fa-star" data-value="3"></i><i class="far fa-star" data-value="4"></i>
-                        <i class="far fa-star" data-value="5"></i>
-                    </div>
-                </div>
-
-                <div class="rating-group" data-name="price">
-                    <label>Price</label>
-                    <input type="hidden" name="price" value="0">
-                    <div class="stars">
-                        <i class="far fa-star" data-value="1"></i><i class="far fa-star" data-value="2"></i>
-                        <i class="far fa-star" data-value="3"></i><i class="far fa-star" data-value="4"></i>
-                        <i class="far fa-star" data-value="5"></i>
-                    </div>
-                </div>
-
-                <div class="rating-group" data-name="value">
-                    <label> Value</label>
-                    <input type="hidden" name="value" value="0">
-                    <div class="stars" id="star">
-                        <i class="far fa-star" data-value="1"></i><i class="far fa-star" data-value="2"></i>
-                        <i class="far fa-star" data-value="3"></i><i class="far fa-star" data-value="4"></i>
-                        <i class="far fa-star" data-value="5"></i>
-                    </div>
-                </div>
-
-                <div class="rating-group" data-name="satisfaction">
-                    <label> Satisfaction Level</label>
-                    <input type="hidden" name="satisfaction" value="0">
-                    <div class="stars">
-                        <i class="far fa-star" data-value="1"></i><i class="far fa-star" data-value="2"></i>
-                        <i class="far fa-star" data-value="3"></i><i class="far fa-star" data-value="4"></i>
-                        <i class="far fa-star" data-value="5"></i>
-                    </div>
-                </div>
-            </div>
-
-            <div class="form-group full">
-                <label> Overall, how would you rate the product?</label>
-                <div class="radio-group">
-                    <label><input type="radio" name="overall_rate" value="1"> 1</label>
-                    <label><input type="radio" name="overall_rate" value="2"> 2</label>
-                    <label><input type="radio" name="overall_rate" value="3"> 3</label>
-                    <label><input type="radio" name="overall_rate" value="4"> 4</label>
-                    <label><input type="radio" name="overall_rate" value="5"> 5</label>
-                </div>
-            </div>
-
-            <div class="form-group full">
-                <label> Would you recommend the product to your friends?</label>
-                <div class="radio-group">
-                    <label><input type="radio" name="recommend" value="yes"> Of course!</label>
-                    <label><input type="radio" name="recommend" value="no"> Never.</label>
-                    <label><input type="radio" name="recommend" value="maybe"> Maybe.</label>
-                </div>
-            </div>
-
-            <div class="form-group full">
-                <label>Let us know your thoughts!</label>
-                <textarea placeholder="Type here..." name="comment_message" rows="4"></textarea>
-            </div>
-
-            <button type="submit" id="review-form">Submit</button>
-        </form>
+<section id="services">
+  <div class="container text-center">
+    <h1 class="title">WHAT WE DO ?</h1>
+    <div class="row text-center">
+      <div class="col-md-4 services">
+         <img src="./assets/imgs/download (i).jpg" alt="" class="service-img">
+         <h4>Growth Marketing</h4>
+         <p>Marketing and advertising of products, goods and resources in a professional way to boost up business.</p>
+      </div>
+      <div class="col-md-4 services">
+         <img src="./assets/imgs/download (j).jpg" alt="" class="service-img">
+         <h4>Online Branding</h4>
+         <p>Letting potential customers and clients aware of the products.</p>
+      </div>
+      <div class="col-md-4 services">
+         <img src="./assets/imgs/download (k).jpg" alt="" class="service-img">
+         <h4>Hair Products</h4>
+         <p>Availabilty of natural and effective hair products that will enhance and strenghtened the hair and protect it against infections.</p>
+      </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script src="./script.js"></script>
+    <button id="btn" type="button" class="btn btn-primary">All services</button>
+  </div>
+</section>
+    
+<section id="about-us">
+  <div class="container">
+    <h1 class="title text-center">WHY CHOOSE US?</h1>
+    <div class="row">
+    <div class="col-md-6 about-us">
+      <p class="about-title">Why we are diffferent</p>
+      <ul>
+        <li>Believe in doing business with honesty</li>
+        <li>Believe in doing business with consistency</li>
+        <li>Believe in doing business with commitment</li>
+        <li>Believe in doing business with truthfulness</li>
+        <li>Believe in doing business with friendship</li>
+        <li>Believe in doing business with  straightforward</li>
+        <li>Believe in doing business with courage</li>
+        <li>Believe in doing business with fairness</li>
+      </ul>
+    </div>
+    <div class="col-md-6">
+      <img src="./assets/imgs/imagescroll.jpg" alt="" class="image-fluid">
+    </div>
+  </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <div class="container">
+    <h1 class="title text-center">WHAT CLIENTS SAY</h1>
+    <div class="row offset-1">
+      <div class="col-md-5 testimonials">
+        <p>Pricelss Beauty Product is one of the best product i have ever used.</p>
+        <img src="./assets/imgs/IMG-20230121-WA0001.jpg" alt="Co-founder">
+        <p class="user-details"><b>Toyin</b><br>Client</p>
+      </div>
+      <div class="col-md-5 testimonials">
+        <p>As a guy, i prefer using Priceless Beauty product more.</p>
+        <img src="./assets/imgs/20240311_140914.jpg" alt="Co-founder">
+        <p class="user-details"><b>Temidayo</b><br>Client</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="social-media">
+  <div class="container text-center">
+    <p>CONNECT WITH US AS WE WOULD LOVE TO GET TO KNOW YOU MORE</p>
+    <div class="social-icons">
+      <img src="./assets/imgs/download.png" alt="">
+  </div>
+</section>
+<!-------- footer-------------- -->
+
+<section id="footer">
+  <div id="contact">
+    <h1>PRICELESS BEAUTY</h1>
+    <h5>Click The Button Below For The Product Review</h5>
+    <hr>
+    <button><a href="./index.html">Get Started!</a></button>
+  </div>
+  <div>
+    <hr>
+    <p class="copyright">Website Crafted by GoldenMike</p>
+  </div>
+</section>
+
+<script src="./smooth-scroll.js"></script>
+<script>
+	var scroll = new SmoothScroll('a[href*="#"]');
+</script>
+
+<script>
+  const btn = document.getElementById('btn');
+  function btnService() {
+    alert('oops! More services on the way... Please bear with us!');
+  }
+  btn.addEventListener('click', btnService)
+</script>
 </body>
 </html>
